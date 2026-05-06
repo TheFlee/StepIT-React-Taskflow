@@ -1,0 +1,8 @@
+body {
+  background: #f8f9fa;
+}
+
+.list-group-item {
+  border-radius: 10px !important;
+  margin-bottom: 8px;
+}
